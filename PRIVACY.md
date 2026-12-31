@@ -1,6 +1,6 @@
 # Privacy Policy / 隐私政策 — XMark
 
-**Last Updated / 最后更新日期:** 2026-12-27
+**Last Updated / 最后更新日期:** 2026-12-30
 
 ---
 
@@ -41,7 +41,7 @@ XMark requests the following permissions in `manifest.json`, each with a clear a
 - No cross-origin injection or remote code execution.
 
 #### 4.5 Host Access (Official Domains Only)
-- `https://x.com/*`, `https://twitter.com/*`, `https://mobile.twitter.com/*`, `https://pro.x.com/*`, `https://lite.x.com/*`, `https://api.x.com/*`, `https://api.twitter.com/*`, `https://*.twimg.com/*`, `https://cdn.syndication.twimg.com/*`
+- `https://x.com/*`, `https://mobile.x.com/*`, `https://m.x.com/*`, `https://twitter.com/*`, `https://mobile.twitter.com/*`, `https://pro.x.com/*`, `https://lite.x.com/*`, `https://api.x.com/*`, `https://api.twitter.com/*`, `https://*.twimg.com/*`, `https://cdn.syndication.twimg.com/*`
 - These are used **exclusively** for read-only bookmark access and local video parsing/downloading from X's official CDN.
 
 ### 5. Data Export & Deletion
@@ -89,7 +89,7 @@ XMark 在 `manifest.json` 中申请以下权限，每项均有明确且最小化
 - 不进行跨域注入或远程代码执行。
 
 #### 4.5 域名访问（仅限官方域名）
-- `https://x.com/*`、`https://twitter.com/*`、`https://mobile.twitter.com/*`、`https://pro.x.com/*`、`https://lite.x.com/*`、`https://api.x.com/*`、`https://api.twitter.com/*`、`https://*.twimg.com/*`、`https://cdn.syndication.twimg.com/*`
+- `https://x.com/*`、`https://mobile.x.com/*`、`https://m.x.com/*`、`https://twitter.com/*`、`https://mobile.twitter.com/*`、`https://pro.x.com/*`、`https://lite.x.com/*`、`https://api.x.com/*`、`https://api.twitter.com/*`、`https://*.twimg.com/*`、`https://cdn.syndication.twimg.com/*`
 - 这些域名**仅**用于书签只读访问及从 X 官方 CDN 本地解析/下载视频。
 
 ### 5. 数据导出与删除
